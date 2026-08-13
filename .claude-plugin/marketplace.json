@@ -1,0 +1,13 @@
+{
+  "name": "bwevents-cowork-marketplace",
+  "owner": {
+    "name": "BW Events Tech"
+  },
+  "plugins": [
+    {
+      "name": "swoogo-site-builder",
+      "source": "./swoogo-site-builder",
+      "description": "Standardized Swoogo event site intake and build. Collects build requirements into a reviewable spec, then executes the build across the Swoogo API and admin UI with verification."
+    }
+  ]
+}

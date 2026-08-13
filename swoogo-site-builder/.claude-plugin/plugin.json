@@ -1,0 +1,14 @@
+{
+  "name": "swoogo-site-builder",
+  "version": "0.6.5",
+  "description": "Standardized Swoogo event site intake and build. Collects build requirements into a reviewable spec, then executes the build across the Swoogo API and admin UI with verification.",
+  "author": {
+    "name": "BW Events Tech"
+  },
+  "keywords": [
+    "swoogo",
+    "events",
+    "registration",
+    "site-build"
+  ]
+}
